@@ -11,7 +11,7 @@ Adresse directe : <https://drive.proton.me/urls/NQZNFWP204#qMhnZgjZlqfz>
 3. Téléchargez **Pack_VA.zip**, puis ouvrez-le d'un double-clic : il contient `outil_va.html` et une notice.
 4. Rangez `outil_va.html` où vous voulez et ouvrez-le d'un double-clic, sur ordinateur, avec Chrome, Firefox, Edge ou Safari.
 
-▶ [Tutoriel vidéo de l'outil (YouTube)](https://youtu.be/MtMdSrxCQ88)
+▶ [Tutoriel vidéo de l'outil (YouTube)](https://youtu.be/_Ny_TLAXaZQ)
 
 Aucune adresse e-mail ni inscription. Sans compte, sans connexion : tout reste sur votre ordinateur.
 
