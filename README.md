@@ -8,7 +8,7 @@ Adresse directe : <https://drive.proton.me/urls/NQZNFWP204#qMhnZgjZlqfz>
 
 1. Cliquez sur **Télécharger l'outil**.
 2. Tapez le **mot de passe** imprimé dans l'**annexe G** du livre.
-3. Téléchargez **Pack_VA.zip**, puis ouvrez-le d'un double-clic : il contient `outil_va.html` et une notice.
+3. Téléchargez **Pack_VA.zip** avec le bouton **Télécharger**. Si Proton affiche « La prévisualisation de ce type de fichier n'est pas prise en charge », c'est normal : un zip ne s'affiche pas à l'écran, il se télécharge. Ouvrez-le ensuite d'un double-clic : il contient `outil_va.html` et une notice.
 4. Rangez `outil_va.html` où vous voulez et ouvrez-le d'un double-clic, sur ordinateur, avec Chrome, Firefox, Edge ou Safari.
 
 ▶ [Tutoriel vidéo de l'outil (YouTube)](https://youtu.be/_Ny_TLAXaZQ)
